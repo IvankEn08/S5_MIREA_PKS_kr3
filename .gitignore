@@ -1,0 +1,9 @@
+.env
+backend/target/
+backend/.idea/
+.tooling/
+apache-maven-*-bin.zip
+backend-mvp/
+backend-full/
+backend-theme/
+reference/
